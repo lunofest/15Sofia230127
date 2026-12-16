@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta property="og:title" content="Sofía - Mis XV Años" />
+    <meta property="og:description"
+        content="¡La cuenta regresiva ha comenzado! Descubre los detalles y confirma tu asistencia." />
+
+    <meta property="og:image" content="https://lunofest.github.io/15Sofia230127/assets/imagenes/miniatura.png" />
+    <meta property="og:url" content="https://lunofest.github.io/15Sofia230127/" />
+    <meta property="og:type" content="website" />
+
+    <meta property="og:image:type" content="image/png" />
+
+    <meta http-equiv="Cache-Control" content="no-store">
+    <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta http-equiv="Cache-Control" content="s-maxage=3600">
+    <meta http-equiv="Cache-Control" content="max-age=3600">
+
+    <script src="cache.js"></script>
+    <script src="main.js"></script>
+    <title>Mis 15 - Sofía</title>
+    <link rel="icon" type="image/x-icon" href="https://evnt.ar/assets/images/favicon.ico">
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Parisienne&family=Nunito+Sans:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- ICONS (FontAwesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css?v15">
+
+    <style>
+        /* Intro removed */
+    </style>
+
+</head>
+
+<body>
+
+    <!-- INTRO / ENVELOPE -->
+    <div id="intro-overlay" class="intro-overlay">
+        <div id="envelope-top" class="envelope-top">
+            <div class="envelope-top-face" aria-hidden="true">
+                <img src="https://evnt.ar/assets/images/envelopet.png" alt="" class="envelope-flap-bg hidden-mobile">
+                <img src="https://evnt.ar/assets/images/envelopetm.png" alt="" class="envelope-flap-bg hidden-desktop">
+            </div>
+            <div class="badge-container" id="open-envelope">
+                <img src="assets/imagenes/sello.png"
+                    class="badge-img" alt="Abrir invitación">
+            </div>
+        </div>
+        <div id="envelope-bottom" class="envelope-bottom">
+            <div class="envelope-bottom-face" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="bg-music" src="assets/musica.mp3" loop preload="auto"></audio>
+
+    <!-- MUSIC PLAYER TRIGGER -->
+    <div id="music-btn" class="music-trigger" style="display: none;">
+        <div class="equalizer" id="equalizer-icon">
+            <span class="bar bar-1"></span>
+            <span class="bar bar-2"></span>
+            <span class="bar bar-3"></span>
+        </div>
+        <i class="fa-solid fa-play" id="play-icon" style="display: none;"></i>
+    </div>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-slider">
+            <img src="assets/fotos_galeria/uno.webp" class="active" alt="Sofía" style="object-position: center 15%;">
+            <img src="assets/fotos_galeria/dos.webp" alt="Sofía" style="object-position: center 20%;">
+            <img src="assets/fotos_galeria/tres.webp" alt="Sofía" style="object-position: center 55%;">
+            <img src="assets/fotos_galeria/cuatro.webp" alt="Sofía" style="object-position: center 30%;">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title" style="font-size: 3rem; font-weight: 700; text-shadow: 0 0 5px #000000d8, 0 0 5px #000000de; ">SOFIA</h1>
+            <h2>¡Cumplo Quince!</h2>
+            <p>y me encantaría compartirlo con vos</p>
+        </div>
+        <a href="#frase-principal" class="hero-arrow" aria-label="Desliza">
+            <i class="fa-solid fa-angle-down"></i>
+        </a>
+    </section>
+
+    <!-- FRASE PRINCIPAL -->
+    <section id="frase-principal" style="background: #3fa277; padding: 40px 0;">
+        <div
+            style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; padding: 40px; text-align: center;">
+            <lord-icon src="https://cdn.lordicon.com/aydxrkfl.json" trigger="loop" state="hover-heartbeat-alt" stroke="light"
+                delay="500" colors="primary:#ffffff,secondary:#ffffff" style="width:70px;height:70px;"></lord-icon>
+            <h2 style="font-size: 32px; font-weight: 200; color: #ffffff; margin: 0 0 8px;">¡Bienvenidos a mis 15! ✨</h2>
+            <p style="font-size: 16px; line-height: 24px; color: #ffffff; max-width: 550px; margin: 0 auto;">Hoy comienza una nueva etapa, llena de sueños, emociones y 
+                momentos inolvidables. <br> Mis 15 años… una noche mágica que quiero compartir con las personas que hacen especial mi vida.</p>
+        </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="container" style="background: rgba(255, 255, 255, 0.9); border-radius: 2em;">
+        <lord-icon class="icon" src="https://cdn.lordicon.com/sylzqxek.json" trigger="loop" state="stroke-light"
+            delay="300" colors="primary:#666,secondary:#3fa277"
+            style="width:70px;height:70px; margin-bottom: 20px;"></lord-icon>
+        <h2 class="fecha__chanchi">Agendá la fecha</h2>
+        <p class="fecha__chanchi2">23 de Enero de 2027</p>
+        <div id="countdown" class="countdown-box">
+            <div class="time-unit">
+                <span id="days">00</span>
+                <span>Días</span>
+            </div>
+            <div class="time-unit">
+                <span id="hs">00</span>
+                <span>Hs</span>
+            </div>
+            <div class="time-unit">
+                <span id="min">00</span>
+                <span>Min</span>
+            </div>
+            <div class="time-unit">
+                <span id="seg">00</span>
+                <span>Seg</span>
+            </div>
+        </div>
+
+
+        <a class="btn"
+            href="https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=NGR2NmN2M2NoczBqMHZoNzlrcjFrOG1wYXEgbHVub2Nvb3JwQG0&tmsrc=lunocoorp%40gmail.com"
+            style="margin-top: 40px">
+            <i class="fa-regular fa-calendar-check" style="margin-right: 10px;"></i>
+            Agendar fecha</a>
+
+    </section>
+
+    <img src="assets/fotos_galeria/cuatro.webp" class="foto_img" alt="">
+
+
+    <!-- EVENTS -->
+    <section class="container" style="background: #ffffff;">
+        <div class="event-grid">
+            <div class="event-card">
+                <img src="assets/imagenes/icono-misa.png" alt="" class="icono-balanceo">
+                <h3>Misa</h3>
+                <div class="event-detail">
+                    <div class="detail-item">
+                        <p>20</p>
+                        <span>Enero</span>
+                    </div>
+                    <div style="width: 1px; height: 40px; background: #ddd;"></div>
+                    <div class="detail-item">
+                        <p>20:30</p>
+                        <span>Horas</span>
+                    </div>
+                </div>
+                <p><b>Catedral Ntra. Sra. de la Encarnación</b></p>
+                <p style="color: var(--text-secondary); margin-bottom: 30px;">Av. 24 de Septiembre 420, San Miguel de Tucumán</p>
+                <a href="https://maps.app.goo.gl/uicdFyw8JaCCFQ4Z6?g_st=ic" target="_blank" class="btn">Cómo llegar</a>
+            </div>
+
+            <div class="event-card">
+                <lord-icon src="https://cdn.lordicon.com/ohcuigqh.json" trigger="loop" stroke="light" delay="300"
+                    colors="primary:#666,secondary:#3fa277"
+                    style="width:70px;height:70px; margin-bottom: 20px;"></lord-icon>
+                <h3>Festejo</h3>
+                <div class="event-detail">
+                    <div class="detail-item">
+                        <p>23</p>
+                        <span>Enero</span>
+                    </div>
+                    <div style="width: 1px; height: 40px; background: #ddd;"></div>
+                    <div class="detail-item">
+                        <p>22:00</p>
+                        <span>Horas</span>
+                    </div>
+                </div>
+                <p><b>Salón Conticello</b></p>
+                <p style="color: var(--text-secondary); margin-bottom: 30px;">Ruta 9 km 1301, Tafí Viejo, Tucumán</p>
+                <a href="https://maps.app.goo.gl/3T7KMLYGGkMJjVoH9?g_st=ic" target="_blank" class="btn">Cómo llegar</a>
+            </div>
+
+            <div class="event-card">
+                <lord-icon src="https://cdn.lordicon.com/dkyhucjt.json" trigger="loop" stroke="light" delay="300"
+                    colors="primary:#666,secondary:#3fa277"
+                    style="width:70px;height:70px; margin-bottom: 20px;"></lord-icon>
+                <h3>Dress Code</h3>
+                <p style="font-size: 1.5rem; font-weight: 700; margin: 20px 0;">Gala</p>
+                <p style="color: var(--text-secondary);">Color verde reservado para cumpleañera</p>
+            </div>
+        </div>
+    </section>
+
+
+
+ <!-- ITINERARIO -->
+    <section class="container" style="background: rgba(255, 255, 255, 0.9); border-radius: 2em;">
+        <img src="assets/vectores/icono-itinerario.svg" alt="" class="icono-balanceo">
+        <h2>Itinerario</h2>
+        <p>23 de Enero del 2027</p>
+        <p>Ingreso de invitados: 22:00</p>
+        <p>Mi ingreso: 23:15</p>
+        <p>Cena: 23:45</p>
+        <p>Inicio del baile: 00:15</p>
+        <p>Fin de la fiesta: 05:00</p>
+    </section>
+
+    <!-- GALLERY -->
+    <!-- <section class="container">
+        <h2>Book de fotos</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="assets/fotos_galeria/uno.webp"></div>
+            <div class="gallery-item"><img src="assets/fotos_galeria/dos.webp"></div>
+            <div class="gallery-item"><img src="assets/fotos_galeria/tres.webp"></div>
+            <div class="gallery-item"><img src="assets/fotos_galeria/cuatro.webp"></div>
+            <div class="gallery-item"><img src="assets/fotos_galeria/cinco.webp"></div>
+            <div class="gallery-item"><img src="assets/fotos_galeria/seis.webp"></div>
+            <div class="gallery-item"><img src="assets/fotos_galeria/siete.webp"></div>
+            <div class="gallery-item"><img src="assets/fotos_galeria/ocho.webp"></div>
+        </div>
+    </section> -->
+
+    <!-- GIFTS -->
+    <section class="container" style="position: relative; overflow: hidden;">
+        <img src="assets/imagenes/foto1.png" alt=""
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;">
+        <div class="card" style="position: relative; z-index: 1; background: rgba(255,255,255,0.9);">
+            <lord-icon src="https://cdn.lordicon.com/kezeezyg.json" trigger="loop" stroke="light" delay="300"
+                colors="primary:#666,secondary:#3fa277"
+                style="width:70px;height:70px; margin-bottom: 20px;"></lord-icon>
+            <h2>Regalos</h2>
+            <p>"Quiero que sepas que tu presencia es lo más importante en mi fiesta y si deseas hacerme un presente,
+                podrás dejarlo en mi mesa de regalos,
+                o colocar tu sobrecito en la urna, también podés hacerlo por transferencia a mi cuenta...
+                y recuerda: <br> ¡Tu cariño es el mejor regalo que puedo recibir!"</p>
+            <h2
+                style="font-size: 1.3rem; margin-bottom: 10px; font-family: var(--body-font); padding: 0 1em; line-height: 1.2; margin-top: 20px;">
+                Transferencia</h2>
+            <p style="font-size: 1.3rem; color: var(--text-secondary); margin-bottom: 20px;">Alias: Sofiagomez.20</p>
+            <button id="btn-copiar-regalos" class="btn"
+                onclick="navigator.clipboard.writeText('Sofiagomez.20').then(() => { this.textContent = '¡Copiado!'; setTimeout(() => this.innerHTML = '<i class=\'fa-regular fa-copy\' style=\'margin-right: 10px;\'></i> Copiar Alias', 2000); })">
+                <i class="fa-regular fa-copy" style="margin-right: 10px;"></i> Copiar Alias
+            </button>
+        </div>
+    </section>
+
+    <!-- PLAYLIST -->
+    <section class="container" style="background: #ffffff; border-radius: 2em;">
+        <img src="assets/vectores/icono-playlist.svg" alt="" class="icono-balanceo" style="width: 120px; height: 70px;">
+        <h2>Playlist</h2>
+        <p style="max-width: 600px; margin: 0 auto 30px;">¿Qué canción no puede faltar en mi fiesta? Sugerila por WhatsApp.</p>
+        <a href="https://api.whatsapp.com/send?phone=543813614461&text=%C2%A1Hola!%20Quiero%20sugerir%20una%20canci%C3%B3n%20para%20la%20playlist%20de%20los%2015%20de%20Sof%C3%ADa%3A%20"
+            target="_blank" class="btn">
+            <i class="fa-brands fa-whatsapp" style="margin-right: 10px;"></i> Sugerir canción
+        </a>
+    </section>
+
+    <img src="assets/fotos_galeria/cinco.webp" class="foto_img" alt="">
+
+
+    <!-- SOCIAL -->
+    <section class="container" style="background: rgba(255, 255, 255, 0.9); border-radius: 2em;">
+        <lord-icon src="https://cdn.lordicon.com/tgyvxauj.json" trigger="loop" stroke="light" delay="300"
+            colors="primary:#666,secondary:#3fa277" style="width:70px;height:70px; margin-bottom: 20px;"></lord-icon>
+        <h2>@sofiigomezz.__</h2>
+        <p style="max-width: 600px; margin: 0 auto 30px;">Seguime en Instagram y compartí tus fotos y videos de la
+            fiesta y etiquétame</p>
+        <!-- <div style="font-weight: 700; color: var(--accent-color); font-size: 1.5rem; margin-bottom: 30px;">
+            #XvNahia #NahiaFest
+        </div> -->
+        <a href="#" target="_blank" class="btn">Ir a Instagram</a>
+    </section>
+
+
+    <img src="assets/fotos_galeria/seis.webp" class="foto_img" alt="">
+
+
+    <!-- CONFIRMATION (RSVP) -->
+    <section class="container">
+        <div class="rsvp-section">
+            <lord-icon src="https://cdn.lordicon.com/heqlbljj.json" trigger="loop" stroke="light" delay="300"
+                colors="primary:#454545,secondary: #3fa277"
+                style="width:70px;height:70px; margin-bottom: 20px;"></lord-icon>
+            <p style="letter-spacing: 5px; color: var(--text-secondary);">RSVP</p>
+            <h2 class="noelia">Confirmación de Asistencia</h2>
+            <p style="color: #ffffff;">Espero que puedas acompañarme.</p>
+            <p style="color: #ffffff;">Por favor confirmar antes del 5 de Enero del 2026</p>
+
+            <form id="rsvp-form" class="rsvp-form">
+                <div class="form-group">
+                    <label>Nombre y Apellido</label>
+                    <input type="text" id="nombre" placeholder="Ej: Juan Pérez" required>
+                </div>
+                <div class="form-group">
+                    <label>¿Asistirás?</label>
+                    <select id="asistencia" required>
+                        <option value="si">¡Sí, ahí estaré!</option>
+                        <option value="no">Lo siento, no puedo ir</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Menu Especial (opcional)</label>
+                    <select id="menu">
+                        <option value="ninguno">Ninguno</option>
+                        <option value="celiaco">Celíaco</option>
+                        <option value="vegetariano">Vegetariano</option>
+                        <option value="vegano">Vegano</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Mensaje para Sofía (opcional)</label>
+                    <textarea id="mensaje" rows="4" placeholder="¡Escribí una dedicatoria!"></textarea>
+                </div>
+                <button type="button" id="btn-whatsapp" class="btn"
+                    style="width: 100%; font-size: 1.1rem; padding: 15px; background: #149d62; font-weight: 400; font-size: 1rem; color: #ffffff;">
+                    <i class="fa-brands fa-whatsapp" style="margin-right: 10px;"></i> Confirmar Presencia
+                </button>
+            </form>
+        </div>
+    </section>
+
+   
+
+    <section class="fraseFinal">
+        <div class="frase__icon-wrapper" style="position: relative; z-index: 999;">
+            <lord-icon class="icon" src="https://cdn.lordicon.com/nvsfzbop.json" trigger="loop" delay="500"
+                colors="primary:#ffffff,secondary:#3fa277, background:#ffffff" style="width:100px;height:100px;"></lord-icon>
+        </div>
+
+        <p class="frase__despedida">Porque los momentos más especiales se vuelven inolvidables cuando se comparten con quienes queremos. ¡No faltes!</p>
+    </section>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="gallery-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer__final1">
+        <div class="footer__inner1">
+            <div class="footer__brand1">
+                <p class="footer__text1">
+                    Página creada por <strong>Luno Digitales</strong>
+                    para los 15 años de <strong>Sofía </strong>.<br>
+                    Todos los derechos reservados. <br>Visítanos en:
+                </p>
+
+            </div>
+
+
+            <a class="footer__site1" href="https://www.luno.net.ar" target="_blank" rel="noopener">www.luno.net.ar</a>
+            <div class="footer__social3">
+                <p class="footer__follow1">Síguenos en nuestras redes</p>
+                <a class="icon-link1"
+                    href="https://www.instagram.com/lunodigitales?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                    aria-label="Instagram de Luno Digitales">
+                    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"
+                            fill="none" />
+                        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5" fill="none" />
+                        <circle cx="18.2" cy="5.8" r="0.7" fill="currentColor" />
+                    </svg>
+                </a>
+                <a class="icon-link1" href="https://www.facebook.com/profile.php?id=61581720891655" target="_blank"
+                    rel="noopener" aria-label="Facebook de Luno Digitales">
+                    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        aria-hidden="true">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+    <style>
+        /* ///////////////// footer /////////////////////// */
+
+
+        .footer__final1 {
+            background: linear-gradient(180deg, #3fa277 0%, #149d62 100%);
+            color: #ffffff;
+            padding: 1.5em 0;
+
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            font-size: 14px;
+            width: clamp(100px, 100%, 1800px);
+            text-align: center;
+            margin: 0 auto 0;
+        }
+
+        .footer__inner1 {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            align-items: center;
+            text-align: center;
+            padding: 0 1em;
+        }
+
+        .footer__text1 {
+            margin: 0;
+            line-height: 1.4;
+        }
+
+        .footer__text1 strong {
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .footer__site1 {
+            display: inline-block;
+            margin-top: 8px;
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 600;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .footer__site1:hover {
+            text-decoration: underline;
+        }
+
+        .footer__social3 {
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 5px;
+        }
+
+        .footer__follow1 {
+            margin: 0;
+            font-size: 14px;
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        .footer__final1 .icon-link1 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .footer__final1 .icon-link1 svg {
+            width: 28px !important;
+            height: 28px !important;
+            display: block;
+            margin: 0;
+        }
+
+        .footer__final1 .icon-link1:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.4);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+
+    <!-- JS -->
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
+    <script src="js/script.js?v15"></script>
+</body>
+
+</html>
